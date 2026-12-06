@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore: ['sprite/**', 'tracker.json', 'credit_names.txt', 'UPSTREAM']
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts
+            test
+            package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm test

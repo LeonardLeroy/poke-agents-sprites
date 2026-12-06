@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A sprite is wrong or missing
+    url: https://github.com/PMDCollab/SpriteCollab
+    about: Sprites are drawn by the PMD Sprite Collab community. Report or contribute them there; this mirror picks changes up every week.
+  - name: Poke Agents extension
+    url: https://github.com/LeonardLeroy/poke-agents/issues
+    about: Bugs and ideas about the extension itself.
+  - name: Discord
+    url: https://discord.gg/rjkrThThhT
+    about: Questions and chat.
