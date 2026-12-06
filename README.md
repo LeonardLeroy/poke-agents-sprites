@@ -26,6 +26,8 @@ the original repository becomes unreachable.
 
 Shadow and offset sheets, portraits and anything else the extension does not read are left out.
 
+`screenshots/` holds the screenshots of the [Poke Agents README](https://github.com/LeonardLeroy/poke-agents#readme); the sync leaves it alone.
+
 ## How it stays up to date
 
 A [GitHub Action](.github/workflows/sync.yml) runs every Monday. It fetches Sprite Collab, copies
