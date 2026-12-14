@@ -28,6 +28,8 @@ Shadow and offset sheets, portraits and anything else the extension does not rea
 
 `screenshots/` holds the screenshots of the [Poke Agents README](https://github.com/LeonardLeroy/poke-agents#readme); the sync leaves it alone.
 
+`pokedex/` holds the animated sprites of the [Poke Agents Pokédex](https://github.com/LeonardLeroy/poke-agents/blob/main/docs/POKEDEX.md); the sync leaves it alone too.
+
 ## How it stays up to date
 
 A [GitHub Action](.github/workflows/sync.yml) runs every Monday. It fetches Sprite Collab, copies
